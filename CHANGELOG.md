@@ -9,6 +9,11 @@ Unreleased section should follow [Release Toolkit](https://github.com/newrelic/r
 
 ## Unreleased
 
+## v2.11.10 - 2026-12-10
+
+### ⛓️ Dependencies
+- Updated go module directive to v1.27.5
+
 ## v2.11.9 - 2026-11-18
 
 ### ⛓️ Dependencies
